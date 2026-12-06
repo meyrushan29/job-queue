@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-05T20:21:59Z",
+ "generatedAt": "2026-12-06T11:44:25Z",
  "threshold": 6,
- "count": 8,
+ "count": 9,
  "jobs": [
   {
    "id": "tj-0001576947",
@@ -54,6 +54,22 @@
    "source": "topjobs.lk"
   },
   {
+   "id": "tj-0001577020",
+   "title": "Full Stack Software Engineer",
+   "company": "Aexis Medical Lanka (PVT) Ltd",
+   "location": "Colombo 3",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-06 00:00:00",
+   "score": 15,
+   "matched": [
+    "full stack"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
    "id": "tj-0001574733",
    "title": "Associate Functional Consultant",
    "company": "Blue Lotus 360� (Pvt) Ltd",
@@ -92,7 +108,7 @@
    "location": "Colombo 1",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
-   "posted": "2026-12-05 00:00:00",
+   "posted": "2026-12-06 00:00:00",
    "score": 12,
    "matched": [
     "associate"
@@ -108,7 +124,7 @@
    "location": "Colombo 5",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
-   "posted": "2026-12-05 00:00:00",
+   "posted": "2026-12-06 00:00:00",
    "score": 12,
    "matched": [
     "associate"
