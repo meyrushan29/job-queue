@@ -1,8 +1,26 @@
 {
- "generatedAt": "2026-12-08T03:09:23Z",
+ "generatedAt": "2026-12-08T14:52:57Z",
  "threshold": 6,
- "count": 8,
+ "count": 9,
  "jobs": [
+  {
+   "id": "tj-0001580058",
+   "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
+   "company": "KOMODO Development Pvt Ltd",
+   "location": "Colombo",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-08 00:00:00",
+   "score": 39,
+   "matched": [
+    "full stack",
+    "javascript",
+    "react"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580058&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
   {
    "id": "tj-0001576947",
    "title": "Full Stack Engineer - Java & React",
