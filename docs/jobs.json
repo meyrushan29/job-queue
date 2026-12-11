@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10T17:58:57Z",
+ "generatedAt": "2026-12-11T19:21:30Z",
  "threshold": 6,
- "count": 10,
+ "count": 8,
  "jobs": [
   {
    "id": "tj-0001580058",
@@ -73,29 +73,13 @@
    "source": "topjobs.lk"
   },
   {
-   "id": "tj-0001575900",
-   "title": "Mobile App Publishing & Release Specialist (iOS & Android) | Full Stack Developer | Mobile App Developer",
-   "company": "360 Dominance",
-   "location": "Colombo",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-11-26 00:00:00",
-   "score": 15,
-   "matched": [
-    "full stack"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575900&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
    "id": "tj-0001577020",
    "title": "Full Stack Software Engineer",
    "company": "Aexis Medical Lanka (PVT) Ltd",
    "location": "Colombo 3",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
-   "posted": "2026-12-10 00:00:00",
+   "posted": "2026-12-11 00:00:00",
    "score": 15,
    "matched": [
     "full stack"
@@ -121,38 +105,6 @@
    "source": "topjobs.lk"
   },
   {
-   "id": "tj-0001575555",
-   "title": "Associate Designer",
-   "company": "Association of Accounting Technicians of Sri Lanka (AAT)",
-   "location": "Colombo 5",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-12-09 00:00:00",
-   "score": 12,
-   "matched": [
-    "associate"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575555&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
-   "id": "tj-0001576421",
-   "title": "Software Engineer / Associate Software Engineer",
-   "company": "Afisol (Pvt) Ltd",
-   "location": "Colombo 1",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-12-10 00:00:00",
-   "score": 12,
-   "matched": [
-    "associate"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
    "id": "tj-0001578478",
    "title": "Flutter Developer",
    "company": "Fortunaglobal (Pvt) Limited",
@@ -166,6 +118,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578478&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001581353",
+   "title": "IT Support Analyst | Junior IT Support Analyst (Day | Night Shift)",
+   "company": "Webappclouds (Pvt) Ltd",
+   "location": "Colombo",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-11 00:00:00",
+   "score": 9,
+   "matched": [
+    "junior"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581353&ec=DEFZZZ",
    "source": "topjobs.lk"
   }
  ]
