@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-16T22:19:50Z",
+ "generatedAt": "2026-12-17T09:39:51Z",
  "threshold": 6,
- "count": 6,
+ "count": 7,
  "jobs": [
   {
    "id": "tj-0001580058",
@@ -69,6 +69,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580667&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001583328",
+   "title": "Associate - Information Security Analyst",
+   "company": "MBSL Insurance Co. Ltd",
+   "location": "Colombo 10",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-17 00:00:00",
+   "score": 12,
+   "matched": [
+    "associate"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583328&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
