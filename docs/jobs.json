@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-17T16:29:39Z",
+ "generatedAt": "2026-12-18T09:27:24Z",
  "threshold": 6,
- "count": 7,
+ "count": 6,
  "jobs": [
   {
    "id": "tj-0001580058",
@@ -85,22 +85,6 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583328&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
-   "id": "tj-0001578478",
-   "title": "Flutter Developer",
-   "company": "Fortunaglobal (Pvt) Limited",
-   "location": "Colombo 3",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-12-03 00:00:00",
-   "score": 9,
-   "matched": [
-    "flutter"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578478&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
