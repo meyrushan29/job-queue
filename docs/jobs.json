@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T15:56:14Z",
+ "generatedAt": "2026-12-19T09:03:12Z",
  "threshold": 6,
- "count": 6,
+ "count": 5,
  "jobs": [
   {
    "id": "tj-0001580058",
@@ -36,23 +36,6 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580943&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
-   "id": "tj-0001579070",
-   "title": "Associate Full-Stack Software Developer",
-   "company": "eHathcare Solutions Pvt Ltd",
-   "location": "Colombo 8",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-12-04 00:00:00",
-   "score": 27,
-   "matched": [
-    "associate",
-    "full-stack"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579070&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
