@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T10:24:31Z",
+ "generatedAt": "2026-12-21T19:56:14Z",
  "threshold": 6,
- "count": 5,
+ "count": 6,
  "jobs": [
   {
    "id": "tj-0001580058",
@@ -84,6 +84,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581353&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001584391",
+   "title": "Junior Operations Executive",
+   "company": "EFutures (Pvt) Limited",
+   "location": "Colombo 7",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-21 00:00:00",
+   "score": 9,
+   "matched": [
+    "junior"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001584391&ec=DEFZZZ",
    "source": "topjobs.lk"
   }
  ]
