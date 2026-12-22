@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T19:56:14Z",
+ "generatedAt": "2026-12-22T10:01:38Z",
  "threshold": 6,
- "count": 6,
+ "count": 8,
  "jobs": [
   {
    "id": "tj-0001580058",
@@ -36,6 +36,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580943&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001584736",
+   "title": "Full - Stack Engineer - Java & React",
+   "company": "Acentura Pvt Ltd",
+   "location": "Colombo",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-22 00:00:00",
+   "score": 15,
+   "matched": [
+    "react"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001584736&ec=0000000666",
    "source": "topjobs.lk"
   },
   {
@@ -100,6 +116,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001584391&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001584638",
+   "title": "Junior Operations Executive",
+   "company": "Invenza Digital Technologies (Pvt) Ltd",
+   "location": "Colombo 1",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-22 00:00:00",
+   "score": 9,
+   "matched": [
+    "junior"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001584638&ec=DEFZZZ",
    "source": "topjobs.lk"
   }
  ]
