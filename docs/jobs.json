@@ -1,26 +1,8 @@
 {
- "generatedAt": "2026-12-22T17:30:30Z",
+ "generatedAt": "2026-12-23T09:50:40Z",
  "threshold": 6,
  "count": 9,
  "jobs": [
-  {
-   "id": "tj-0001580058",
-   "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
-   "company": "KOMODO Development Pvt Ltd",
-   "location": "Colombo",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-12-08 00:00:00",
-   "score": 39,
-   "matched": [
-    "full stack",
-    "javascript",
-    "react"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580058&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
   {
    "id": "tj-0001580943",
    "title": "Full Stack Developer (Java & React)",
@@ -116,6 +98,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001584391&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001585040",
+   "title": "Junior Executive - Artificial intelligence (AI)",
+   "company": "Sarvodaya Development Finance PLC",
+   "location": "Colombo 8",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-22 00:00:00",
+   "score": 9,
+   "matched": [
+    "junior"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001585040&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
