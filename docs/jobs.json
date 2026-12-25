@@ -1,25 +1,8 @@
 {
- "generatedAt": "2026-12-24T17:26:20Z",
+ "generatedAt": "2026-12-25T10:19:14Z",
  "threshold": 6,
  "count": 8,
  "jobs": [
-  {
-   "id": "tj-0001580943",
-   "title": "Full Stack Developer (Java & React)",
-   "company": "Fortunaglobal (Pvt) Limited",
-   "location": "Colombo 3",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-12-10 00:00:00",
-   "score": 30,
-   "matched": [
-    "full stack",
-    "react"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580943&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
   {
    "id": "tj-0001584736",
    "title": "Full - Stack Engineer - Java & React",
@@ -130,6 +113,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001584638&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001585093",
+   "title": "IT Economics Junior Executive (1)",
+   "company": "Micronet Global Services (Pvt) Ltd",
+   "location": "Colombo",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-24 00:00:00",
+   "score": 9,
+   "matched": [
+    "junior"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=0000000419&jc=0001585093&ec=0000000552",
    "source": "topjobs.lk"
   }
  ]
