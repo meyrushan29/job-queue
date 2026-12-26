@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T17:23:06Z",
+ "generatedAt": "2026-12-26T09:46:31Z",
  "threshold": 6,
- "count": 8,
+ "count": 7,
  "jobs": [
   {
    "id": "tj-0001584736",
@@ -33,22 +33,6 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583328&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
-   "id": "tj-0001581353",
-   "title": "IT Support Analyst | Junior IT Support Analyst (Day | Night Shift)",
-   "company": "Webappclouds (Pvt) Ltd",
-   "location": "Colombo",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-12-11 00:00:00",
-   "score": 9,
-   "matched": [
-    "junior"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581353&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
